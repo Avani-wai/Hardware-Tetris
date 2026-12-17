@@ -1,4 +1,4 @@
-module 60hz_generator (
+module sixtyhz_generator (
   input wire clk,
   input wire rst,
   output wire tick_60Hz
